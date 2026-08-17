@@ -1,8 +1,7 @@
 # AlphaNet Strategy Page — Clone
 
 A working implementation of the "BTC trading strategy" page design
-(Claude artifact `992fcfd0-079a-4bac-bd0a-d07190ea80eb`, "AlphaNet
-Strategies Redesign"), built with the same overall architecture as the
+("AlphaNet Strategies Redesign"), built with the same overall architecture as the
 production site at [alphanet.global](https://alphanet.global/): a static
 React SPA frontend that calls a separate backend API for all market
 data — nothing is hardcoded into the frontend.
